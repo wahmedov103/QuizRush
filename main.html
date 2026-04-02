@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Rush</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- STARTING SCREEN -->
+    <div id="startScreen" class="container">
+        <h1 class="mainText main_relative">Quiz Rush</h1>
+        <p class="typography">choose the number of players</p>
+        <div class="grid">
+            <button id="p1button" class="buttonStyle relative typography" onclick="chooseTheme(1)">1 player</button>
+            <button id="p2button" class="buttonStyle typography" onclick="chooseTheme(2)">2 players</button>
+            <button id="p3button" class="buttonStyle relative typography" onclick="chooseTheme(3)">3 players</button>
+            <button id="p4button" class="buttonStyle typography" onclick="chooseTheme(4)">4 players</button>
+        </div>
+       
+    </div>
+
+    <!--THEME SCREEN-->
+    <div id="themeScreen" class="container hidden">
+        <h1 class="mainText main_relative">Quiz Rush</h1>
+        <p class="typography">choose theme</p>
+        
+        <div>
+            <button id="theme1button" class="buttonStyle relative typography" onclick="startGame('HTML')">HTML</button>
+            <button id="theme2button" class="buttonStyle typography" onclick="startGame('CSS')">CSS</button>
+        </div>
+        <div>
+            <button id="theme3button" class="buttonStyle relative typography" onclick="startGame('JavaScript')">JavaScript</button>
+            <button id="theme4button" class="buttonStyle typography" onclick="startGame('Mixed')">Mixed</button>
+            
+        </div>
+        
+    </div>
+
+    <!--GAME SCREEN-->
+    <div id="gameScreen" class="container  hidden">
+
+        <h2 id="question" class="ansText"></h2>
+
+        <div id="answers" class="grid">
+
+        </div>
+
+    </div>
+
+    <!--RESULTS SCREEN-->
+    <div id="resultScreen" class="coolerContainer hidden">
+        <h2 id="winnerText" class="ansText"></h2>
+        <div id="resultsList"></div>
+
+        <button id="restartButton" class="restartButton buttonStyle typography" onclick="restartGame()">Заново</button>
+    </div>
+    
+
+    <div class="containerForBack">
+
+        <div id="1234" class="hidden">
+            <div id="timer"></div>
+            <div id="currentPlayer"></div>
+        </div>
+        
+
+        <button id="backbutton" class="hidden" onclick="goBack(1)">Back</button>
+
+
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
